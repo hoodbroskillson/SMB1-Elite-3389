@@ -1,0 +1,26 @@
+{
+  "last_row_rgb_sha256": "12ca502b669d215cbbd65643ba49055d598d458be0664392306890d70af19e4b",
+  "verified_through": 4299,
+  "source_first_final_line": 4157,
+  "candidate_first_final_line": 4156,
+  "source_ratnes": [
+    3428,
+    3771,
+    4219
+  ],
+  "candidate_ratnes": [
+    3428,
+    3770,
+    4218
+  ],
+  "candidate_quicknes": [
+    3428,
+    3770,
+    4218
+  ],
+  "reference_quicknes": [
+    3428,
+    3771,
+    4219
+  ]
+}
