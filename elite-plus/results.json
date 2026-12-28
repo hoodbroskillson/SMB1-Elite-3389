@@ -1,0 +1,20 @@
+{
+  "baseline_sha256": "4b07c269b4b69ccf3dda4af7d5f0cddc16b5e9a5b453be887bc7081c59d29e8a",
+  "movie_sha256": "6cc9cb0ef6161535c35140c6a170901dc3f6552087aa3e7f0163af6a75e2f752",
+  "sample_count": 5389,
+  "start": 40,
+  "victory": 3428,
+  "timed_frames": 3389,
+  "final_line": 4156,
+  "closing_task": 4218,
+  "held_button_frames": 1269,
+  "opposite_directions": 22,
+  "nonempty_pad_frames": 988,
+  "controller_changes": 434,
+  "changed_frames": 503,
+  "ram_sha256": "6bc9a25756305b0b8dfc09998952103d311c570acc485f74b4d5779e2a88856c",
+  "ratnes_matching_bytes": 11036672,
+  "neshawk_checkpoints": 33,
+  "quicknes_fields": 36,
+  "final_line_rgb_sha256": "12ca502b669d215cbbd65643ba49055d598d458be0664392306890d70af19e4b"
+}

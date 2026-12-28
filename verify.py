@@ -1,6 +1,8 @@
 """Check the released controller movie and replay reports with standard Python."""
-import csv,hashlib,json,sys
+import csv,hashlib,json,subprocess,sys
 from pathlib import Path
+if not __debug__:
+    raise RuntimeError('Run without -O so checks are enabled')
 here=Path(__file__).resolve().parent
 for row in (here/'SHA256SUMS.txt').read_text().splitlines():
     h,name=row.split('  ',1)
@@ -48,4 +50,5 @@ sweep=list(csv.DictReader((here/'last-input.csv').open()))
 assert len(sweep)==s['terminal_states_tested']
 assert sum(int(x['pad_pairs']) for x in sweep)==s['early_finish_trials']
 assert not any(int(x['reported_splits'])for x in sweep)
-print('Movie and recorded evidence checked. 3389 frames, World 8 at 3428, closing task 4 at 4218.')
+print('Elite checked. 3389 frames, World 8 at 3428, closing task 4 at 4218.', flush=True)
+subprocess.run([sys.executable, here/'elite-plus'/'verify.py', m], check=True)
